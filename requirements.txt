@@ -2,3 +2,6 @@ langchain
 python-dotenv
 langchain-openai
 langsmith
+fastapi
+uvicorn
+langserve
